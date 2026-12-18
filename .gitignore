@@ -1,0 +1,8 @@
+﻿.agents/
+.agent/
+.claude/
+skills/
+*.skill
+.env
+.env.*
+!.env.example
